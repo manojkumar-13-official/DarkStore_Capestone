@@ -1,6 +1,7 @@
 package org.example.main;
 
 import org.example.operations.CustomerOperation;
+import org.example.operations.OrderItemOperation;
 import org.example.operations.OrderOperation;
 import org.example.operations.RiderOperation;
 import org.example.util.DBConnectionUtil;
@@ -51,7 +52,7 @@ public class DarkStoreMain {
                         OrderOperation.performOperation(sc);
                     }
                     case 6 ->{
-                        //OrderItemOperation.performOperation(sc);
+                        OrderItemOperation.performOperation(sc);
                     }
                     case 7 ->{
                         //OrderItemOperation.performOperation(sc);
