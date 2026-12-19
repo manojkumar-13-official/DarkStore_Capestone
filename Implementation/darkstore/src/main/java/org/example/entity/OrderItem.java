@@ -91,8 +91,8 @@ public class OrderItem {
 
     @Override
     public String toString() {
-        return "OrderItem [id=" + id + ", orderId=" + orderId + ", productId=" + productId +
-                ", stockBatchId=" + stockBatchId + ", quantity=" + quantity +
-                ", unitPrice=" + unitPrice + ", subtotal=" + subtotal + "]";
+        return "OrderItem [id = " + id + ", orderId = " + orderId + ", productId = " + productId +
+                ", stockBatchId = " + stockBatchId + ", quantity = " + quantity +
+                ", unitPrice = " + unitPrice + ", subtotal = " + subtotal + "]";
     }
 }

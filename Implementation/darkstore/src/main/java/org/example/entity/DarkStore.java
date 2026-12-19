@@ -81,7 +81,7 @@ public class DarkStore {
 
     @Override
     public String toString() {
-        return "DarkStore [id=" + id + ", name=" + name + ", address=" + address +
-                ", pincode=" + pincode + ", phone=" + phone + ", status=" + status + "]";
+        return "DarkStore [id = " + id + ", name = " + name + ", address = " + address +
+                ", pincode = " + pincode + ", phone = " + phone + ", status = " + status + "]";
     }
 }

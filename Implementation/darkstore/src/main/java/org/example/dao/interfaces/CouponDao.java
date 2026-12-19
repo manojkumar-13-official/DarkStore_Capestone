@@ -5,7 +5,7 @@ import org.example.entity.Coupon;
 import java.util.List;
 
 public interface CouponDao {
-    Coupon getCouponId(int couponId);
+    Coupon getCouponById(int couponId);
 
     List<Coupon> getAllCoupons();
 

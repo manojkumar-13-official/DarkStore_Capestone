@@ -84,8 +84,8 @@ public class Coupon {
 
     @Override
     public String toString() {
-        return "Coupon [id=" + id + ", code=" + code + ", validity=" + validity +
-                ", discount=" + discount + ", discountType=" + discountType +
-                ", minAmount=" + minAmount + "]";
+        return "Coupon [id = " + id + ", code = " + code + ", validity = " + validity +
+                ", discount = " + discount + ", discountType = " + discountType +
+                ", minAmount = " + minAmount + "]";
     }
 }

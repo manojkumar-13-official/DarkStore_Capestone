@@ -155,9 +155,9 @@ public class Orders {
 
     @Override
     public String toString() {
-        return "Order [id=" + id + ", customerId=" + customerId + ", darkStoreId=" + darkStoreId +
-                ", riderId=" + riderId + ", couponId=" + couponId + ", deliveryAddress=" + deliveryAddress +
-                ", subtotal=" + subtotal + ", discountAmount=" + discountAmount + ", totalAmount=" + totalAmount +
-                ", status=" + status + ", orderedAt=" + orderedAt + ", deliveredAt=" + deliveredAt + "]";
+        return "Order [id = " + id + ", customerId = " + customerId + ", darkStoreId = " + darkStoreId +
+                ", riderId = " + riderId + ", couponId = " + couponId + ", deliveryAddress = " + deliveryAddress +
+                ", subtotal = " + subtotal + ", discountAmount = " + discountAmount + ", totalAmount = " + totalAmount +
+                ", status = " + status + ", orderedAt = " + orderedAt + ", deliveredAt = " + deliveredAt + "]";
     }
 }

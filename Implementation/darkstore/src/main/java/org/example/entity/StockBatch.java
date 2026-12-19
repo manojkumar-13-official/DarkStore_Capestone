@@ -82,8 +82,8 @@ public class StockBatch {
 
     @Override
     public String toString() {
-        return "StockBatch [id=" + id + ", productId=" + productId + ", darkStoreId=" + darkStoreId +
-                ", batchNumber=" + batchNumber + ", quantityAvailable=" + quantityAvailable +
-                ", expiryDate=" + expiryDate + "]";
+        return "StockBatch [id = " + id + ", productId = " + productId + ", darkStoreId = " + darkStoreId +
+                ", batchNumber = " + batchNumber + ", quantityAvailable = " + quantityAvailable +
+                ", expiryDate = " + expiryDate + "]";
     }
 }

@@ -1,9 +1,6 @@
 package org.example.main;
 
-import org.example.operations.CustomerOperation;
-import org.example.operations.OrderItemOperation;
-import org.example.operations.OrderOperation;
-import org.example.operations.RiderOperation;
+import org.example.operations.*;
 import org.example.util.DBConnectionUtil;
 
 import java.sql.Connection;
@@ -24,14 +21,15 @@ public class DarkStoreMain {
             while(flag){
                 System.out.println("---- Quick Commerce DarkStore Application ----");
                 System.out.println("1. Customer Operations");
-                System.out.println("2. DarkStore Operations");
-                System.out.println("3. StockBatch Operations");
+                System.out.println("2. Product Operations");
+                System.out.println("3. DarkStore Operations");
                 System.out.println("4. Rider Operations");
                 System.out.println("5. Order Operations");
                 System.out.println("6. OrderItem Operations");
                 System.out.println("7. Coupon Operations");
-                System.out.println("8. Key Functionality Operations");
-                System.out.println("9.Exit the Program");
+                System.out.println("8. StockBatch Operations");
+                System.out.println("9. Key Functionality Operations");
+                System.out.println("0.Exit the Program");
                 System.out.println();
                 System.out.println("Enter the Option : ");
                 int option = Integer.parseInt(sc.nextLine());
@@ -40,10 +38,10 @@ public class DarkStoreMain {
                         CustomerOperation.performOperation(sc);
                     }
                     case 2->{
-                        //RestaurantOperation.performOperation(sc);
+                        ProductOperation.performOperation(sc);
                     }
                     case 3->{
-                        //MenuItemOperation.performOperation(sc);
+                        DarkStoreOperation.performOperation(sc);
                     }
                     case 4->{
                         RiderOperation.performOperation(sc);
@@ -55,12 +53,15 @@ public class DarkStoreMain {
                         OrderItemOperation.performOperation(sc);
                     }
                     case 7 ->{
-                        //OrderItemOperation.performOperation(sc);
+                        CouponOperation.performOperation(sc);
                     }
                     case 8 ->{
-
+                        StockBatchOperation.performOperation(sc);
                     }
                     case 9 ->{
+
+                    }
+                    case 0 ->{
                         System.out.println("Exit from th operations");
                         flag = false;
                     }

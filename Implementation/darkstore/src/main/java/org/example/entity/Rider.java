@@ -52,8 +52,8 @@ public class Rider extends Person{
 
     @Override
     public String toString() {
-        return "Rider [id=" + getId() + ", darkStoreId=" + darkStoreId + ", firstname=" + getFirstname() +
-                ", lastname=" + getLastname() + ", phone=" + getPhone() + ", status=" + status +
-                ", vehicleType=" + vehicleType + "]";
+        return "Rider [id = " + getId() + ", darkStoreId = " + darkStoreId + ", firstname = " + getFirstname() +
+                ", lastname = " + getLastname() + ", phone = " + getPhone() + ", status = " + status +
+                ", vehicleType = " + vehicleType + "]";
     }
 }
