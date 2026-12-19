@@ -52,12 +52,13 @@ public class CustomerDaoImpl implements CustomerDao {
     public String addCustomer(Customer newCustomer) {
         int val = 0;
         try(Connection con = DBConnectionUtil.getConnection()){
-            String sql = "insert into customer(firstname,lastname,phone,address) values (?,?,?,?)";
+            String sql = "insert into customer(firstname,lastname,phone,address,pincode) values (?,?,?,?,?)";
             PreparedStatement ps = con.prepareStatement(sql);
             ps.setString(1, newCustomer.getFirstname());
             ps.setString(2, newCustomer.getLastname());
             ps.setString(3, newCustomer.getPhone());
             ps.setString(4, newCustomer.getAddress());
+            ps.setString(5, newCustomer.getPincode());
 
             val = ps.executeUpdate();
 
@@ -71,7 +72,7 @@ public class CustomerDaoImpl implements CustomerDao {
     public Customer updateCustomer(Customer updateCustomer) {
         try (Connection con = DBConnectionUtil.getConnection()) {
 
-            String sql = "update customer set firstname = ?, lastname = ?, phone = ?, address = ? WHERE id = ?";
+            String sql = "update customer set firstname = ?, lastname = ?, phone = ?, address = ?,pincode = ? WHERE id = ?";
 
             PreparedStatement ps = con.prepareStatement(sql);
 
@@ -79,7 +80,8 @@ public class CustomerDaoImpl implements CustomerDao {
             ps.setString(2, updateCustomer.getLastname());
             ps.setString(3, updateCustomer.getPhone());
             ps.setString(4, updateCustomer.getAddress());
-            ps.setInt(5, updateCustomer.getId());
+            ps.setString(5, updateCustomer.getPincode());
+            ps.setInt(6, updateCustomer.getId());
 
             int val = ps.executeUpdate();
 

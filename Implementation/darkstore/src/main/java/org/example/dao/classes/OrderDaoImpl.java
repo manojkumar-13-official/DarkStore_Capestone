@@ -200,7 +200,7 @@ public class OrderDaoImpl implements OrderDao {
 
         try (Connection con = DBConnectionUtil.getConnection()) {
 
-            String sql = "delete from orders where orderId = ?";
+            String sql = "delete from orders where id = ?";
             PreparedStatement ps = con.prepareStatement(sql);
             ps.setInt(1, orderId);
 

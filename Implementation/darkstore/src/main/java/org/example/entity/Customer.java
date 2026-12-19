@@ -40,7 +40,7 @@ public class Customer extends Person {
 
     @Override
     public String toString() {
-        return "Customer [id=" + getId() + ", fname=" + getFirstname() + ", lname=" + getLastname() +
-                ", phone=" + getPhone() + ", address=" + address + ", pincode=" + pincode + "]";
+        return "Customer [ id = " + getId() + ", firstname = " + getFirstname() + ", lastname = " + getLastname() +
+                ", phone = " + getPhone() + ", address = " + address + ", pincode = " + pincode + " ]";
     }
 }

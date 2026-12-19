@@ -1,5 +1,8 @@
 package org.example.main;
 
+import org.example.operations.CustomerOperation;
+import org.example.operations.OrderOperation;
+import org.example.operations.RiderOperation;
 import org.example.util.DBConnectionUtil;
 
 import java.sql.Connection;
@@ -33,7 +36,7 @@ public class DarkStoreMain {
                 int option = Integer.parseInt(sc.nextLine());
                 switch(option){
                     case 1 ->{
-                        //CustomerOperation.performOperation(sc);
+                        CustomerOperation.performOperation(sc);
                     }
                     case 2->{
                         //RestaurantOperation.performOperation(sc);
@@ -42,13 +45,13 @@ public class DarkStoreMain {
                         //MenuItemOperation.performOperation(sc);
                     }
                     case 4->{
-                        //RiderOperation.performOperation(sc);
+                        RiderOperation.performOperation(sc);
                     }
                     case 5 ->{
-                        //OrderOperation.performOperation(sc);
+                        OrderOperation.performOperation(sc);
                     }
                     case 6 ->{
-                        //ReportGeneratorOperation.performOperation(sc,ordersList,orderItemsList,ridersList);
+                        //OrderItemOperation.performOperation(sc);
                     }
                     case 7 ->{
                         //OrderItemOperation.performOperation(sc);

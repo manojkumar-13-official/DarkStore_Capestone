@@ -47,7 +47,7 @@ public class RiderDaoImpl implements RiderDao {
             ResultSet rs = ps.executeQuery();
 
             while (rs.next()) {
-                Rider rider = new Rider(rs.getInt("id"),rs.getInt("darkstoreId"), rs.getString("firstName"), rs.getString("lastName"),rs.getString("phone"), rs.getString("vehicleType"), rs.getString("status"));
+                Rider rider = new Rider(rs.getInt("id"),rs.getInt("darkstoreId"), rs.getString("firstName"), rs.getString("lastName"),rs.getString("phone"), rs.getString("status"), rs.getString("vehicleType"));
 
                 riders.add(rider);
             }
