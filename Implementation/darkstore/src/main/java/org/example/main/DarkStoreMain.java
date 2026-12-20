@@ -59,7 +59,7 @@ public class DarkStoreMain {
                         StockBatchOperation.performOperation(sc);
                     }
                     case 9 ->{
-
+                        KeyFeatureOperation.performOperation(sc);
                     }
                     case 0 ->{
                         System.out.println("Exit from th operations");
